@@ -7,7 +7,7 @@ import tseslint from 'typescript-eslint';
 
 export default [
   { ignores: ['dist', 'node_modules'] },
-  // Configuration pour JavaScript et JSX
+  // config for JavaScript and JSX
   {
     files: ['**/*.{js,jsx}'],
     languageOptions: {
@@ -37,7 +37,7 @@ export default [
       ],
     },
   },
-  // Configuration pour TypeScript et TSX
+  // config for TypeScript and TSX
   ...tseslint.configs.recommended,
   {
     files: ['**/*.{ts,tsx}'],
@@ -70,7 +70,7 @@ export default [
         'warn',
         { allowConstantExport: true },
       ],
-      'no-unused-vars': 'off', // Turn off base rule as it conflicts with @typescript-eslint version
+      'no-unused-vars': 'off',
       '@typescript-eslint/no-unused-vars': [
         'error',
         {

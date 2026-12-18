@@ -2,8 +2,7 @@
   "compilerOptions": {
     "jsx": "react",
     "resolveJsonModule": true,
-    "esModuleInterop": true,
-    "baseUrl": "./"
+    "esModuleInterop": true
   },
   "include": ["."]
 }
